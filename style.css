@@ -27,6 +27,13 @@ body{
   text-align:center;
   box-shadow:var(--shadow);
 }
+.site-footer{
+  background:linear-gradient(90deg,var(--primary), #2da8d8);
+  color:white;
+  padding:22px;
+  text-align:center;
+  box-shadow:var(--shadow);
+}
 .site-header h1{margin:0;font-family:'Poppins',sans-serif;font-weight:700}
 .site-header .tagline{margin:6px 0 0;font-size:0.95rem;opacity:0.95}
 
