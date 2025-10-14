@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Daily Helper Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Daily Helper Dashboard</h1>
+    <p class="tagline">Weather • Currency • Random Profile • Decision Maker</p>
+  </header>
+
+  <main class="grid">
+    <section id="weather-card" class="card">
+      <h2>Weather</h2>
+      <form id="weather-form" class="form-inline" aria-label="Search weather">
+        <input id="city-input" type="search" placeholder="Enter city (e.g. London)" required>
+        <button type="submit">Search</button>
+      </form>
+      <div id="weather-output" class="card-content">
+        <p class="muted">Search a city to see current weather and forecast.</p>
+      </div>
+    </section>
+
+    <section id="currency-card" class="card">
+      <h2>Currency Converter</h2>
+      <div class="form-group">
+        <label>From: <input id="from-currency" value="USD"></label>
+        <label>To: <input id="to-currency" value="EUR"></label>
+      </div>
+      <div class="form-group">
+        <label>Amount: <input id="amount" type="number" value="100" min="0"></label>
+        <button id="convert-btn">Convert</button>
+      </div>
+      <div id="currency-output" class="card-content">
+        <p class="muted">Conversion result appears here.</p>
+      </div>
+    </section>
+
+    <section id="profile-card" class="card">
+      <h2>Random User Generator</h2>
+      <button id="gen-user">Generate Profile</button>
+      <div id="profile-output" class="card-content">
+        <p class="muted">Click generate to create a mock user profile you can save.</p>
+      </div>
+      <div class="profile-actions">
+        <button id="save-profile" class="hidden">Save Profile</button>
+        <button id="clear-profiles">Clear Saved Profiles</button>
+      </div>
+      <details id="saved-list">
+        <summary>Saved Profiles (<span id="saved-count">0</span>)</summary>
+        <div id="saved-profiles" class="saved-list"></div>
+      </details>
+    </section>
+
+    <section id="decision-card" class="card">
+      <h2>Yes / No Decision Maker</h2>
+      <input id="decision-question" placeholder="Ask a yes/no question...">
+      <button id="ask-btn">Ask</button>
+      <div id="decision-output" class="card-content">
+        <p class="muted">Ask a question and click Ask to get a yes/no answer with GIF.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+            <p>&copy; <span id="currentyear"></span> Sabelo K. Mpungose - Newcastle, South Africa</p>
+            <p id="lastModified"></p>
+    </div>
+  </footer>
+
+  
+</body>
+</html>

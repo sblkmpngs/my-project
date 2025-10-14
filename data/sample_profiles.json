@@ -1,0 +1,38 @@
+[
+  {
+    "uuid": "1a2b3c4d",
+    "username": "jdoe",
+    "first": "John",
+    "last": "Doe",
+    "email": "john.doe@example.com",
+    "phone": "+1 555-111-2222",
+    "street": "123 Main St",
+    "city": "Cape Town",
+    "state": "Western Cape",
+    "country": "South Africa",
+    "postcode": "8000",
+    "dob": "1985-06-15T00:00:00Z",
+    "age": 40,
+    "nat": "ZA",
+    "picture_large": "https://randomuser.me/api/portraits/men/75.jpg",
+    "picture_thumb": "https://randomuser.me/api/portraits/thumb/men/75.jpg"
+  },
+  {
+    "uuid": "2b3c4d5e",
+    "username": "asmith",
+    "first": "Alice",
+    "last": "Smith",
+    "email": "alice.smith@example.com",
+    "phone": "+44 20 7946 0958",
+    "street": "22 Baker St",
+    "city": "London",
+    "state": "Greater London",
+    "country": "United Kingdom",
+    "postcode": "NW1",
+    "dob": "1990-01-20T00:00:00Z",
+    "age": 35,
+    "nat": "GB",
+    "picture_large": "https://randomuser.me/api/portraits/women/65.jpg",
+    "picture_thumb": "https://randomuser.me/api/portraits/thumb/women/65.jpg"
+  }
+]
